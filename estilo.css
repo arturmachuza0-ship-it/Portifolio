@@ -1,0 +1,33 @@
+/* Portfólio de Artur Júlio Machuza - estilo externo */
+:root{--azul:#0b3c5d;--azul2:#1d6f8b;--fundo:#f2f7f9;--ambar:#e8a33d;--texto:#1c2b33;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--fundo);color:var(--texto);font-family:Verdana,Geneva,sans-serif;font-size:16px;line-height:1.65;}
+header{background:var(--azul);color:#fff;padding:18px 24px;border-bottom:5px solid var(--ambar);}
+header .marca{font-family:Georgia,"Times New Roman",serif;font-size:24px;margin:0 0 10px 0;text-align:left;}
+nav a{color:#fff;text-decoration:none;margin-right:20px;padding:4px 0;border-bottom:2px solid transparent;}
+nav a:hover,nav a.activo{border-bottom-color:var(--ambar);}
+main{max-width:920px;margin:0 auto;padding:32px 24px;}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:36px;color:var(--azul);margin:0 0 12px 0;text-align:left;}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:24px;color:var(--azul2);margin-top:32px;}
+h3{font-size:18px;color:var(--azul);margin-bottom:4px;}
+p{max-width:70ch;}
+hr{border:0;border-top:2px solid var(--azul2);margin:28px 0;}
+.hero{display:flex;gap:32px;align-items:center;flex-wrap:wrap;}
+.hero img{width:240px;height:300px;object-fit:cover;border:4px solid var(--azul);border-radius:6px;}
+.subtitulo{color:var(--azul2);font-size:20px;font-weight:bold;margin-top:0;}
+table{border-collapse:collapse;width:100%;margin:16px 0;}
+th{background:var(--azul);color:#fff;padding:10px;text-align:left;}
+td{padding:10px;border:1px solid var(--azul2);vertical-align:top;}
+tr:nth-child(even) td{background:#e3eef3;}
+td.centro,th.centro{text-align:center;}
+.projecto{display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap;margin-bottom:28px;}
+.projecto img{width:320px;max-width:100%;border:2px solid var(--azul);}
+.projecto div{flex:1;min-width:240px;}
+label{display:block;margin-top:12px;font-weight:bold;color:var(--azul);}
+input,textarea{width:100%;max-width:480px;padding:8px;border:2px solid var(--azul2);font-family:inherit;font-size:15px;}
+input:focus,textarea:focus,a:focus,button:focus{outline:3px solid var(--ambar);}
+button{margin-top:16px;background:var(--azul);color:#fff;border:0;padding:10px 24px;font-size:16px;cursor:pointer;}
+button:hover{background:var(--azul2);}
+a{color:var(--azul2);}
+footer{text-align:center;color:#fff;background:var(--azul);padding:14px;font-size:14px;margin-top:24px;}
+@media print{header,footer{background:#fff;color:#000;border:0}nav a{color:#000}}
